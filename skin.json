@@ -14,7 +14,7 @@
 	"license-name": "GPL-2.0-or-later",
 	"type": "skin",
 	"requires": {
-		"MediaWiki": ">= 1.43.0"
+		"MediaWiki": ">= 1.46.0"
 	},
 	"ConfigRegistry": {
 		"cavendish": "MediaWiki\\Config\\GlobalVarConfig::newInstance"
@@ -34,6 +34,16 @@
 					"name": "cavendish",
 					"bodyOnly": true,
 					"template": "CavendishTemplate",
+					"menus": [
+						"user-page",
+						"user-interface-preferences",
+						"notifications",
+						"user-menu",
+						"associated-pages",
+						"views",
+						"actions",
+						"variants"
+					],
 					"styles": [
 						"skins.cavendish",
 						"skins.cavendish.blue"
@@ -47,6 +57,16 @@
 				{
 					"name": "cavendish-brown",
 					"template": "CavendishTemplate",
+					"menus": [
+						"user-page",
+						"user-interface-preferences",
+						"notifications",
+						"user-menu",
+						"associated-pages",
+						"views",
+						"actions",
+						"variants"
+					],
 					"styles": [
 						"skins.cavendish",
 						"skins.cavendish.brown"
@@ -60,6 +80,16 @@
 				{
 					"name": "cavendish-green",
 					"template": "CavendishTemplate",
+					"menus": [
+						"user-page",
+						"user-interface-preferences",
+						"notifications",
+						"user-menu",
+						"associated-pages",
+						"views",
+						"actions",
+						"variants"
+					],
 					"styles": [
 						"skins.cavendish",
 						"skins.cavendish.green"
